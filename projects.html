@@ -1,29 +1,32 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
 		<title>Umair Raizan | Projects</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="Data analytics, data science, machine learning, software, AI, and hackathon projects by Umair Raizan." />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="assets/css/site.css" />
 	</head>
-	<body class="is-preload landing-page">
-		<div class="landing-shell">
-			<header class="landing-header">
+	<body>
+		<header class="site-header">
+			<div class="wrap">
 				<a href="index.html" class="brand">Umair Raizan</a>
-				<nav class="landing-nav">
+				<nav class="site-nav">
 					<a href="index.html">Home</a>
 					<a href="index.html#about">About</a>
 					<a href="index.html#contact">Contact</a>
 				</nav>
-			</header>
+			</div>
+		</header>
 
-			<main class="landing-main">
-				<section class="projects-hero">
-					<p class="hero-kicker">Portfolio</p>
-					<h1>Projects</h1>
-				</section>
+		<main>
+			<section class="page-hero">
+				<div class="wrap"><h1>Projects</h1></div>
+			</section>
 
+			<div class="wrap">
 				<div class="project-tabs">
 					<button class="tab-btn active" data-filter="analytics">Data Analytics</button>
 					<button class="tab-btn" data-filter="ml">Data Science &amp; ML</button>
@@ -39,12 +42,11 @@
 				<section class="projects-grid">
 					<article class="project-card analytics">
 						<a href="https://job-market-analytics-dash-j7e9sixyphp7wbvnappqpei.streamlit.app/" target="_blank" rel="noopener" class="project-card-image">
-							<img src="https://images.pexels.com/photos/7109316/pexels-photo-7109316.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260" alt="UK Data Job Market Analytics Platform" />
-							<span class="project-tag">Python · PostgreSQL · LangChain</span>
+							<img src="./images/job-market-dashboard.jpg" alt="UK Data Job Market Analytics Platform" />
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://job-market-analytics-dash-j7e9sixyphp7wbvnappqpei.streamlit.app/" target="_blank" rel="noopener">UK Data Job Market Analytics Platform</a></h2>
-							<p>An automated ETL pipeline pulling 800+ UK data-job postings into PostgreSQL, paired with an AI chat assistant and an interactive Streamlit dashboard for exploring salary and market trends.</p>
+							<p>An automated ETL pipeline pulling 6,900+ UK data-job postings into PostgreSQL, paired with an AI chat assistant and an interactive Streamlit dashboard for exploring salary and market trends.</p>
 							<ul class="tool-tags">
 								<li>Python</li>
 								<li>pandas</li>
@@ -57,15 +59,14 @@
 								<li>GitHub Actions</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://job-market-analytics-dash-j7e9sixyphp7wbvnappqpei.streamlit.app/" target="_blank" rel="noopener" class="button primary">View Live Demo →</a>
+								<a href="https://job-market-analytics-dash-j7e9sixyphp7wbvnappqpei.streamlit.app/" target="_blank" rel="noopener" class="button primary">View Live Demo <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 
 					<article class="project-card analytics">
 						<a href="https://github.com/umairai21/Diseases-Risk-Data-Analysis.git" class="project-card-image">
-							<img src="./images/online-data-analysis-flat-illustration-of-data-analytics-vector.jpg" alt="Global Cardiometabolic Risk Dashboard" />
-							<span class="project-tag">Power BI · PostgreSQL</span>
+							<img src="./images/cardiometabolic-dashboard.jpg" alt="Global Cardiometabolic Risk Dashboard" />
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://github.com/umairai21/Diseases-Risk-Data-Analysis.git">Global Cardiometabolic Risk Dashboard (1980–2014)</a></h2>
@@ -77,15 +78,14 @@
 								<li>Power BI</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://github.com/umairai21/Diseases-Risk-Data-Analysis.git" class="button primary">View Project →</a>
+								<a href="https://github.com/umairai21/Diseases-Risk-Data-Analysis.git" class="button primary">View Project <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 
 					<article class="project-card analytics">
 						<a href="https://github.com/umairai21/SQL-Retail-Sales-Analysis.git" class="project-card-image">
-							<img src="./images/image 3.webp" alt="Exploratory Data Analysis in SQL" />
-							<span class="project-tag">SQL · PostgreSQL</span>
+							<img src="./images/retail-sql.svg" alt="Exploratory Data Analysis in SQL" />
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://github.com/umairai21/SQL-Retail-Sales-Analysis.git">Exploratory Data Analysis in SQL</a></h2>
@@ -95,15 +95,14 @@
 								<li>PostgreSQL</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://github.com/umairai21/SQL-Retail-Sales-Analysis.git" class="button primary">View Project →</a>
+								<a href="https://github.com/umairai21/SQL-Retail-Sales-Analysis.git" class="button primary">View Project <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 
 					<article class="project-card analytics center-last">
 						<a href="https://github.com/umairai21/Customer-Behaviour-Analysis.git" class="project-card-image">
-							<img src="./images/image 2.jpg" alt="Customer Purchase Behaviour Analysis" />
-							<span class="project-tag">Python · Power BI</span>
+							<img src="./images/customer-dashboard.jpg" alt="Customer Purchase Behaviour Analysis" />
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://github.com/umairai21/Customer-Behaviour-Analysis.git">Customer Purchase Behaviour Analysis</a></h2>
@@ -118,29 +117,22 @@
 								<li>Power BI</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://github.com/umairai21/Customer-Behaviour-Analysis.git" class="button primary">Full Story →</a>
+								<a href="https://github.com/umairai21/Customer-Behaviour-Analysis.git" class="button primary">Full Story <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 
 					<article class="project-card ml placeholder" hidden>
-						<div class="project-card-image">
-							<img src="./images/pic01.jpg" alt="Data Science &amp; Machine Learning Projects" />
-							<span class="project-tag">Coming Soon</span>
-						</div>
 						<div class="project-card-body">
+							<span class="badge">Coming Soon</span>
 							<h2>Data Science &amp; Machine Learning Projects</h2>
 							<p>Work in progress. Projects covering statistical modelling, feature engineering, predictive analytics, classification, regression, and model deployment on real-world datasets will be published here soon.</p>
-							<div class="project-card-footer">
-								<span class="button">Coming Soon</span>
-							</div>
 						</div>
 					</article>
 
-					<article class="project-card software">
+					<article class="project-card software" hidden>
 						<a href="https://collabubte-hackathon.vercel.app" target="_blank" rel="noopener" class="project-card-image">
 							<img src="./images/recall-radar.jpg" alt="Recall Radar" />
-							<span class="project-tag">Hackathon · Next.js · Voice AI</span>
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://collabubte-hackathon.vercel.app" target="_blank" rel="noopener">Recall Radar</a></h2>
@@ -153,17 +145,16 @@
 								<li>Groq</li>
 								<li>Resend</li>
 							</ul>
-							<div class="project-card-footer two-buttons">
-								<a href="https://collabubte-hackathon.vercel.app" target="_blank" rel="noopener" class="button primary">Live Demo →</a>
+							<div class="project-card-footer">
+								<a href="https://collabubte-hackathon.vercel.app" target="_blank" rel="noopener" class="button primary">Live Demo <span class="arrow" aria-hidden="true">→</span></a>
 								<a href="https://github.com/umairai21/Collabute-Hackathon---Recall-Radar" target="_blank" rel="noopener" class="button">GitHub</a>
 							</div>
 						</div>
 					</article>
 
-					<article class="project-card software">
+					<article class="project-card software" hidden>
 						<a href="https://github.com/umairai21/JusticeVision" target="_blank" rel="noopener" class="project-card-image">
 							<img src="./images/justicevision.svg" alt="JusticeVision" />
-							<span class="project-tag">Generative AI · Pix2Pix GAN</span>
 						</a>
 						<div class="project-card-body">
 							<h2><a href="https://github.com/umairai21/JusticeVision" target="_blank" rel="noopener">JusticeVision</a></h2>
@@ -178,43 +169,41 @@
 								<li>Google Colab</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://github.com/umairai21/JusticeVision" target="_blank" rel="noopener" class="button primary">View Project →</a>
+								<a href="https://github.com/umairai21/JusticeVision" target="_blank" rel="noopener" class="button primary">View Project <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 
-					<article class="project-card software">
-						<a href="https://github.com/umairai21/event-driven-trading-engine" target="_blank" rel="noopener" class="project-card-image">
-							<img src="./images/trading-engine.svg" alt="Event-Driven Trading Engine" />
-							<span class="project-tag">Go · NATS · gRPC · PostgreSQL</span>
+					<article class="project-card software" hidden>
+						<a href="https://github.com/umairai21/robo-ledger" target="_blank" rel="noopener" class="project-card-image">
+							<img src="./images/robo-ledger.jpg" alt="Robo-Ledger demo: customer portfolio beside the backend's step-by-step view" />
 						</a>
 						<div class="project-card-body">
-							<h2><a href="https://github.com/umairai21/event-driven-trading-engine" target="_blank" rel="noopener">Event-Driven Trading Engine</a></h2>
-							<p>A distributed microservices trading simulator in Go. It streams live Binance crypto prices through NATS JetStream, runs a threshold-based trading strategy, checks every order against a gRPC risk service, and records trades in an ACID-compliant PostgreSQL ledger. Containerised with Docker, with a GitHub Actions CI pipeline.</p>
+							<h2><a href="https://github.com/umairai21/robo-ledger" target="_blank" rel="noopener">Robo-Ledger</a></h2>
+							<p>A mini robo-advisor backend. Customers deposit money and pick a risk plan, and the system invests it in fractional ETF shares and rebalances when prices drift. A Django service and a Go service communicate through Redis Streams, backed by a double-entry ledger and payment webhooks that never credit a customer twice.</p>
 							<ul class="tool-tags">
+								<li>Python</li>
+								<li>Django</li>
 								<li>Go</li>
-								<li>NATS JetStream</li>
-								<li>gRPC</li>
-								<li>Protocol Buffers</li>
 								<li>PostgreSQL</li>
+								<li>Redis Streams</li>
 								<li>Docker</li>
+								<li>pytest</li>
 								<li>GitHub Actions</li>
 							</ul>
 							<div class="project-card-footer">
-								<a href="https://github.com/umairai21/event-driven-trading-engine" target="_blank" rel="noopener" class="button primary">View Project →</a>
+								<a href="https://github.com/umairai21/robo-ledger" target="_blank" rel="noopener" class="button primary">View Project <span class="arrow" aria-hidden="true">→</span></a>
 							</div>
 						</div>
 					</article>
 				</section>
-			</main>
-		</div>
+			</div>
+		</main>
 
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
+		<footer class="site-footer">
+			<div class="wrap"><p>© 2026 Umair Raizan. Built with care.</p></div>
+		</footer>
+
+		<script src="assets/js/site.js"></script>
 	</body>
 </html>

@@ -1,121 +1,130 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
 		<title>Umair Raizan | Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="Umair Raizan's portfolio: data analytics, data science, and machine learning, plus software and AI work." />
-		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="assets/css/site.css" />
 	</head>
-	<body class="is-preload landing-page">
-		<div class="landing-shell">
-			<header class="landing-header">
+	<body>
+		<header class="site-header">
+			<div class="wrap">
 				<a href="index.html" class="brand">Umair Raizan</a>
-				<nav class="landing-nav">
+				<nav class="site-nav">
 					<a href="projects.html">Projects</a>
 					<a href="#about">About</a>
 					<a href="#contact">Contact</a>
 				</nav>
-			</header>
+			</div>
+		</header>
 
-			<main class="landing-main">
-				<section class="hero-section">
+		<main>
+			<section class="hero">
+				<div class="wrap">
 					<div class="hero-copy">
 						<h1>Umair Raizan</h1>
-						<p class="hero-kicker">Data Analytics · Data Science · Machine Learning</p>
-						<p>I work with data end to end: cleaning it, analysing it, and turning it into dashboards, insights, and models that support real decisions. With a background in software engineering, I also build software and AI-driven automations, and integrate AI tools into everyday workflows.</p>
+						<p class="hero-role">Data Analytics · Data Science · Machine Learning</p>
+						<p class="hero-intro">I work with data end to end: cleaning it, analysing it, and turning it into dashboards, insights, and models that support real decisions. With a background in software engineering, I also build software and AI-driven automations, and integrate AI tools into everyday workflows.</p>
 						<div class="hero-actions">
-							<a href="projects.html" class="button primary">View Projects →</a>
-							<a href="#contact" class="button outline">Get In Touch</a>
+							<a href="projects.html" class="button primary">View Projects <span class="arrow" aria-hidden="true">→</span></a>
+							<a href="#contact" class="button">Get In Touch</a>
 						</div>
 					</div>
+					<div class="hero-photo">
+						<img src="./images/WhatsApp Image 2026-09-15 at 23.18.25.jpeg" alt="Umair Raizan" width="616" height="708" />
+					</div>
+				</div>
+			</section>
 
-					<div class="hero-image-wrap">
-						<img src="./images/WhatsApp Image 2026-09-15 at 23.18.25.jpeg" alt="Umair Raizan" />
+			<section id="projects" class="section">
+				<div class="wrap">
+					<h2>Projects</h2>
+					<p class="section-lead">Data is my main focus. I also build software and AI projects.</p>
+					<div class="category-cards">
+						<a href="projects.html#analytics" class="category-card">
+							<svg viewBox="0 0 400 200" aria-hidden="true"><rect width="400" height="200" fill="#3d56d6"/><rect class="art-move bar" x="40" y="148" width="38" height="52" fill="#ffffff"/><rect class="art-move bar" x="96" y="116" width="38" height="84" fill="#ffffff"/><rect class="art-move bar" x="152" y="130" width="38" height="70" fill="#ffffff"/><rect class="art-move bar" x="208" y="88" width="38" height="112" fill="#ffffff"/><rect class="art-move bar" x="264" y="102" width="38" height="98" fill="#ffffff"/><rect class="art-move bar" x="320" y="50" width="38" height="150" fill="#ffd21f"/></svg>
+							<div class="category-text">
+								<h3>Data Analytics</h3>
+								<p>SQL analysis, ETL pipelines, dashboards, and business insights.</p>
+								<span class="category-link">Explore <span class="arrow" aria-hidden="true">→</span></span>
+							</div>
+						</a>
+						<a href="projects.html#ml" class="category-card">
+							<svg viewBox="0 0 400 200" aria-hidden="true"><rect width="400" height="200" fill="#ffd21f"/><path d="M24 182L376 50" stroke="#3d56d6" stroke-width="5"/><circle class="art-move dot" cx="44" cy="156" r="7" fill="#141a3a"/><circle class="art-move dot" cx="63" cy="143" r="7" fill="#141a3a"/><circle class="art-move dot" cx="82" cy="151" r="7" fill="#141a3a"/><circle class="art-move dot" cx="101" cy="132" r="7" fill="#141a3a"/><circle class="art-move dot" cx="120" cy="121" r="7" fill="#141a3a"/><circle class="art-move dot" cx="139" cy="132" r="7" fill="#141a3a"/><circle class="art-move dot" cx="158" cy="152" r="7" fill="#141a3a"/><circle class="art-move dot" cx="177" cy="139" r="7" fill="#141a3a"/><circle class="art-move dot" cx="196" cy="131" r="7" fill="#141a3a"/><circle class="art-move dot" cx="215" cy="96" r="7" fill="#141a3a"/><circle class="art-move dot" cx="234" cy="106" r="7" fill="#141a3a"/><circle class="art-move dot" cx="253" cy="86" r="7" fill="#141a3a"/><circle class="art-move dot" cx="272" cy="74" r="7" fill="#141a3a"/><circle class="art-move dot" cx="291" cy="64" r="7" fill="#141a3a"/><circle class="art-move dot" cx="310" cy="63" r="7" fill="#141a3a"/><circle class="art-move dot" cx="329" cy="93" r="7" fill="#141a3a"/><circle class="art-move dot" cx="348" cy="82" r="7" fill="#141a3a"/></svg>
+							<div class="category-text">
+								<h3>Data Science &amp; ML</h3>
+								<p>Statistical modelling and applied predictive work.</p>
+								<span class="category-link">Explore <span class="arrow" aria-hidden="true">→</span></span>
+							</div>
+						</a>
+						<a href="projects.html#software" class="category-card">
+							<svg viewBox="0 0 400 200" aria-hidden="true"><rect width="400" height="200" fill="#141a3a"/><path d="M92 100H200M200 100C250 100 240 52 308 52M200 100C250 100 240 148 308 148" stroke="#98a3d8" stroke-width="4" fill="none"/><rect class="art-move dot" x="48" y="72" width="76" height="56" rx="10" fill="#ffffff"/><circle class="art-move dot" cx="200" cy="100" r="30" fill="#ffd21f"/><rect class="art-move dot" x="288" y="28" width="68" height="48" rx="10" fill="#3d56d6"/><rect class="art-move dot" x="288" y="124" width="68" height="48" rx="10" fill="#3d56d6"/></svg>
+							<div class="category-text">
+								<h3>Software, AI &amp; Other</h3>
+								<p>Software development, AI-driven automations, and AI tool integrations.</p>
+								<span class="category-link">Explore <span class="arrow" aria-hidden="true">→</span></span>
+							</div>
+						</a>
 					</div>
-				</section>
+					<a href="projects.html" class="button primary">View Full Portfolio <span class="arrow" aria-hidden="true">→</span></a>
+				</div>
+			</section>
 
-				<section id="projects" class="landing-section">
-					<div class="section-heading">
-						<h2>Projects</h2>
-						<p>Data is my main focus. I also build software and AI projects.</p>
-					</div>
-					<div class="preview-cards">
-						<a href="projects.html#analytics" class="preview-card">
-							<span class="preview-icon">
-								<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
-							</span>
-							<h3>Data Analytics</h3>
-							<p>SQL analysis, ETL pipelines, dashboards, and business insights.</p>
-							<span class="preview-link">Explore →</span>
-						</a>
-						<a href="projects.html#ml" class="preview-card">
-							<span class="preview-icon">
-								<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
-							</span>
-							<h3>Data Science &amp; ML</h3>
-							<p>Statistical modelling and applied predictive work.</p>
-							<span class="preview-link">Explore →</span>
-						</a>
-						<a href="projects.html#software" class="preview-card">
-							<span class="preview-icon">
-								<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
-							</span>
-							<h3>Software, AI &amp; Other</h3>
-							<p>Software development, AI-driven automations, and AI tool integrations.</p>
-							<span class="preview-link">Explore →</span>
-						</a>
-					</div>
-					<a href="projects.html" class="button primary">View Full Portfolio →</a>
-				</section>
-
-				<section id="about" class="landing-section">
-					<div class="section-heading">
-						<h2>About</h2>
-					</div>
-					<p>I'm currently based in Dubai, completing an MSc in AI and Data Science at Middlesex University Dubai. My core interests are data analytics, data science, and machine learning.</p>
-					<p>I got into data through software engineering. I spent time building automations, working with ERP systems, and writing SQL to solve real operational problems. Along the way I realised the part I cared about most was understanding what the data from those systems was telling people. Today my work spans the full data lifecycle: cleaning and exploring data with Python and SQL, building dashboards in Power BI, and, through my MSc, applying statistical modelling and machine learning to build, evaluate, and interpret predictive models. Whether the result is a dashboard or a model, the goal is the same: turning complex data into something people can act on.</p>
-					<p>That engineering foundation is still a big part of how I work. I build software and AI-driven automations, and integrate AI tools into my day-to-day workflows to remove repetitive work and get to insights faster.</p>
-					<div class="skill-group">
-						<p class="skill-group-label">Data</p>
-						<div class="skill-tags">
-							<span class="skill-tag">Python</span>
-							<span class="skill-tag">SQL</span>
-							<span class="skill-tag">PostgreSQL</span>
-							<span class="skill-tag">Power BI</span>
-							<span class="skill-tag">Data Visualization</span>
-							<span class="skill-tag">Statistics</span>
-							<span class="skill-tag">ETL Pipelines</span>
+			<section id="about" class="section about">
+				<div class="wrap">
+					<h2>About</h2>
+					<div class="about-grid">
+						<div class="about-text">
+							<p class="about-lead">I'm currently based in Dubai, completing an MSc in AI and Data Science at Middlesex University Dubai. My core interests are data analytics, data science, and machine learning.</p>
+							<p>I got into data through software engineering. I spent time building automations, working with ERP systems, and writing SQL to solve real operational problems. Along the way I realised the part I cared about most was understanding what the data from those systems was telling people. Today my work spans the full data lifecycle: cleaning and exploring data with Python and SQL, building dashboards in Power BI, and, through my MSc, applying statistical modelling and machine learning to build, evaluate, and interpret predictive models. Whether the result is a dashboard or a model, the goal is the same: turning complex data into something people can act on.</p>
+							<p>That engineering foundation is still a big part of how I work. I build software and AI-driven automations, and integrate AI tools into my day-to-day workflows to remove repetitive work and get to insights faster.</p>
+						</div>
+						<div class="about-skills">
+							<div class="skill-group">
+								<h3>Data</h3>
+								<ul class="skill-list">
+									<li>Python</li>
+									<li>SQL</li>
+									<li>PostgreSQL</li>
+									<li>Power BI</li>
+									<li>Data Visualization</li>
+									<li>Statistics</li>
+									<li>ETL Pipelines</li>
+								</ul>
+							</div>
+							<div class="skill-group">
+								<h3>Software &amp; AI</h3>
+								<ul class="skill-list">
+									<li>Software Engineering</li>
+									<li>Automation</li>
+									<li>LangChain</li>
+									<li>Streamlit</li>
+								</ul>
+							</div>
 						</div>
 					</div>
-					<div class="skill-group">
-						<p class="skill-group-label">Software &amp; AI</p>
-						<div class="skill-tags">
-							<span class="skill-tag secondary">Software Engineering</span>
-							<span class="skill-tag secondary">Automation</span>
-							<span class="skill-tag secondary">LangChain</span>
-							<span class="skill-tag secondary">Streamlit</span>
-						</div>
-					</div>
-				</section>
+				</div>
+			</section>
 
-				<section id="contact" class="landing-section">
-					<div class="section-heading">
-						<h2>Contact</h2>
-						<p>Let's connect!</p>
-					</div>
+			<section id="contact" class="section contact">
+				<div class="wrap">
+					<h2>Contact</h2>
+					<p class="section-lead">Let's connect!</p>
 					<div class="contact-links">
-						<a href="mailto:umairraizan21@gmail.com" class="button">Email</a>
-						<a href="tel:+971544103667" class="button">Call</a>
-						<a href="https://www.linkedin.com/in/umair-raizan-32196223b" target="_blank" rel="noopener" class="button">LinkedIn</a>
-						<a href="https://umairai21.github.io" target="_blank" rel="noopener" class="button">GitHub</a>
+						<a href="mailto:umairraizan21@gmail.com" class="button">Email <span class="arrow" aria-hidden="true">→</span></a>
+						<a href="tel:+971544103667" class="button">Call <span class="arrow" aria-hidden="true">→</span></a>
+						<a href="https://www.linkedin.com/in/umair-raizan-32196223b" target="_blank" rel="noopener" class="button">LinkedIn <span class="arrow" aria-hidden="true">→</span></a>
+						<a href="https://github.com/umairai21" target="_blank" rel="noopener" class="button">GitHub <span class="arrow" aria-hidden="true">→</span></a>
 					</div>
-				</section>
+				</div>
+			</section>
+		</main>
 
-				<footer class="landing-footer">
-					<p>© 2026 Umair Raizan. Built with care.</p>
-				</footer>
-			</main>
-		</div>
+		<footer class="site-footer">
+			<div class="wrap"><p>© 2026 Umair Raizan. Built with care.</p></div>
+		</footer>
 	</body>
 </html>
