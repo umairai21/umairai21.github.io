@@ -1,35 +1,35 @@
-// Project category tabs on projects.html.
 (() => {
 
-	const tabs = [...document.querySelectorAll(".tab-btn")];
-	const panels = document.querySelectorAll(".project-card, .tab-intro");
+	// Dubai time in the header.
+	const clock = document.querySelector(".clock");
+	const time = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Dubai", hour: "2-digit", minute: "2-digit" });
+	const tick = () => { clock.textContent = time.format(new Date()) + " Dubai"; };
+	tick();
+	setInterval(tick, 10000);
 
-	if (!tabs.length) return;
+	// Work categories, linkable as #software and #data.
+	const tabs = [...document.querySelectorAll(".tabs button")];
+	const groups = [...document.querySelectorAll(".group")];
 
-	const showTab = (filter) => {
-
-		tabs.forEach(tab => {
-			const active = tab.dataset.filter === filter;
-			tab.classList.toggle("active", active);
-			tab.setAttribute("aria-pressed", active);
-		});
-
-		panels.forEach(panel => { panel.hidden = !panel.classList.contains(filter); });
-
+	const showGroup = (name) => {
+		tabs.forEach(tab => tab.setAttribute("aria-pressed", tab.dataset.group === name));
+		groups.forEach(group => { group.hidden = group.dataset.group !== name; });
 	};
 
-	// Open the tab named in the URL hash (e.g. projects.html#software).
-	const showFromHash = () => {
-		const hash = location.hash.slice(1);
-		showTab(tabs.some(tab => tab.dataset.filter === hash) ? hash : tabs[0].dataset.filter);
+	const fromHash = () => {
+		const name = location.hash.slice(1);
+		if (!tabs.some(tab => tab.dataset.group === name)) return;
+		showGroup(name);
+		document.getElementById("work").scrollIntoView();
 	};
 
 	tabs.forEach(tab => tab.addEventListener("click", () => {
-		showTab(tab.dataset.filter);
-		history.replaceState(null, "", "#" + tab.dataset.filter);
+		showGroup(tab.dataset.group);
+		history.replaceState(null, "", "#" + tab.dataset.group);
 	}));
 
-	window.addEventListener("hashchange", showFromHash);
-	showFromHash();
+	window.addEventListener("hashchange", fromHash);
+	showGroup(tabs[0].dataset.group);
+	fromHash();
 
 })();
